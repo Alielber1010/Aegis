@@ -15,7 +15,7 @@ make test
 
 | Path | Responsibility |
 |---|---|
-| `src/aegis/domain.py` | Shared models: Document, Chunk, Citation, Answer, Scope |
+| `src/aegis/domain/` | Shared models, one class per file (`artifact.py`, later `document.py`, `chunk.py`, …) |
 | `src/aegis/ingestion/` | PDF -> clean, chunked, embedded rows |
 | `src/aegis/retrieval/` | Lexical, dense, hybrid, rerank; always tenant- and version-scoped |
 | `src/aegis/generation/` | Prompts, grounded answers, guardrails |
