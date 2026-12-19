@@ -15,3 +15,9 @@ data/
 # eval sets: local only for now (contain quotes + screenshots of copyrighted codes)
 evals/datasets/human_v1/
 evals/datasets/claude_v1/
+
+# research notes and papers: local only
+research/
+
+# local test logs
+logs/
