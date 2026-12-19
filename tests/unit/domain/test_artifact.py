@@ -1,6 +1,8 @@
-from aegis.domain import Artifact
 import pytest
 from pydantic import ValidationError
+
+from aegis.domain import Artifact
+
 
 def test_floorplan_artifact_from_drawings20_p11():
     a = Artifact(
